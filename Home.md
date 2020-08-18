@@ -26,3 +26,14 @@ https://redcsur.net
 
 https://actipedia.org/about
 (USER-GENERATED DATABASE)
+
+https://archive.org/help/wayback_api.php
+The Wayback Machine is an initiative of the Internet Archive, a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other projects include Open Library & archive-it.org.
+Your use of the Wayback Machine is subject to the Internet Archive's Terms of Use.
+
+https://bibliotecha.info/workshop/
+
+Tecnologia Sociais Feministas
+https://padlet.com/crocomila/mapatecsolfeminista?fbclid=IwAR1GAcBTonFR_wRz-oGg2MFYqm9NlqgTOVOGuALmMa8Hx2_txMH_X2SaUYs
+
+
